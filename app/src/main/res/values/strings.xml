@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Cinta Rasa Nusantara</string>
+    <string name="splash_tagline">Katalog Kuliner Khas Indonesia</string>
+    <string name="cd_app_logo">Logo Aplikasi Cinta Rasa Nusantara</string>
+
+    <string name="nav_home">Katalog</string>
+    <string name="nav_profile">Profil</string>
+
+    <string name="home_title">Daftar Menu Kuliner</string>
+    <string name="btn_toggle_layout_grid">Mode Grid</string>
+    <string name="btn_toggle_layout_list">Mode List</string>
+
+    <string name="detail_title">Detail Kuliner</string>
+    <string name="detail_category_label">Kategori / Asal</string>
+    <string name="detail_price_label">Estimasi Harga</string>
+    <string name="detail_desc_label">Deskripsi Lengkap</string>
+    <string name="cd_detail_image">Gambar Detail Kuliner</string>
+
+    <string name="profile_title">Laporan 2</string>
+    <string name="profile_name">Abraham</string>
+    <string name="profile_nim">202431041</string>
+    <string name="profile_class">Pemrograman Mobile C</string>
+    <string name="profile_label_name">Nama</string>
+    <string name="profile_label_nim">NIM</string>
+    <string name="profile_label_class">Kelas</string>
+    <string name="cd_profile_photo">Foto Profil Praktikan</string>
+
+    <string name="item_1_nama">Rendang Daging Sapi</string>
+    <string name="item_1_singkat">Masakan daging bersantan dan rempah khas Minangkabau.</string>
+    <string name="item_1_kategori">Sumatera Barat • Hidangan Utama</string>
+    <string name="item_1_harga">Rp35.000 - Rp55.000</string>
+    <string name="item_1_deskripsi">Rendang dimasak perlahan menggunakan santan kental serta campuran rempah seperti lengkuas, serai, bawang putih, jahe, dan cabai hingga bumbu meresap dan menghitam.</string>
+
+    <string name="item_2_nama">Sate Ayam Madura</string>
+    <string name="item_2_singkat">Potongan daging ayam bakar dengan bumbu kacang gurih manis.</string>
+    <string name="item_2_kategori">Jawa Timur • Bakar &amp; Panggang</string>
+    <string name="item_2_harga">Rp20.000 - Rp30.000</string>
+    <string name="item_2_deskripsi">Daging ayam yang ditusuk dan dibakar di atas arang, disajikan dengan siraman saus kacang halus, kecap manis, irisan bawang merah, cabai rawit, dan lontong atau nasi.</string>
+
+    <string name="item_3_nama">Gudeg Jogja</string>
+    <string name="item_3_singkat">Olahan nangka muda manis gurih khas Yogyakarta.</string>
+    <string name="item_3_kategori">DI Yogyakarta • Hidangan Tradisional</string>
+    <string name="item_3_harga">Rp22.000 - Rp38.000</string>
+    <string name="item_3_deskripsi">Nangka muda yang direbus berjam-jam dengan gula aren, santan, dan daun jati, umumnya disantap bersama ayam kampung, telur pindang, tahu/tempe bacem, dan sambal goreng krecek.</string>
+
+    <string name="item_4_nama">Soto Betawi</string>
+    <string name="item_4_singkat">Kuah santan dan susu gurih dengan isian daging sapi dan jeroan.</string>
+    <string name="item_4_kategori">DKI Jakarta • Berkuah</string>
+    <string name="item_4_harga">Rp28.000 - Rp45.000</string>
+    <string name="item_4_deskripsi">Soto khas Betawi berkuah gurih dari perpaduan santan dan susu, dilengkapi potongan daging sapi, tomat segar, kentang goreng, daun bawang, emping, dan jeruk limau.</string>
+
+    <string name="item_5_nama">Pempek Palembang</string>
+    <string name="item_5_singkat">Olahan ikan giling dan sagu disajikan dengan kuah cuko asam pedas.</string>
+    <string name="item_5_kategori">Sumatera Selatan • Camilan &amp; Utama</string>
+    <string name="item_5_harga">Rp18.000 - Rp35.000</string>
+    <string name="item_5_deskripsi">Terbuat dari daging ikan tenggiri atau gabus yang dicampur tepung sagu, direbus lalu digoreng, dan dinikmati bersama kuah cuko beraroma gula aren, bawang putih, cabai, dan asam jawa.</string>
+
+    <string name="item_6_nama">Rawon Surabaya</string>
+    <string name="item_6_singkat">Sup daging sapi berkuah hitam pekat berbumbu kluwek.</string>
+    <string name="item_6_kategori">Jawa Timur • Berkuah</string>
+    <string name="item_6_harga">Rp27.000 - Rp42.000</string>
+    <string name="item_6_deskripsi">Rawon terkenal dengan warna kuah gelap alami dari kluwek, berisi potongan daging sapi empuk yang disajikan dengan tauge pendek, sambal terasi, kerupuk udang, dan telur asin.</string>
+
+    <string name="item_7_nama">Nasi Liwet Solo</string>
+    <string name="item_7_singkat">Nasi gurih dimasak dengan santan, suwiran ayam, dan opor.</string>
+    <string name="item_7_kategori">Jawa Tengah • Hidangan Nasi</string>
+    <string name="item_7_harga">Rp18.000 - Rp30.000</string>
+    <string name="item_7_deskripsi">Nasi yang dimasak menggunakan santan, daun salam, dan serai sehingga pulen dan harum, disajikan bersama suwiran ayam, sayur labu siam, telur areh, dan kuah santan gurih.</string>
+
+    <string name="item_8_nama">Ayam Betutu</string>
+    <string name="item_8_singkat">Ayam utuh atau potongan berbumbu base genep khas Bali.</string>
+    <string name="item_8_kategori">Bali • Hidangan Rempah</string>
+    <string name="item_8_harga">Rp30.000 - Rp55.000</string>
+    <string name="item_8_deskripsi">Ayam yang dilumuri bumbu lengkap tradisional Bali (base genep) seperti kunyit, kencur, jahe, bawang, dan cabai, lalu dikukus atau dipanggang hingga daging empuk dan kaya aroma rempah.</string>
+</resources>
